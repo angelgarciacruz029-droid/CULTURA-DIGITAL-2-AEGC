@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Conexión de Interruptor de Escalera</title>
+
+<style>
+    *{
+        margin:0;
+        padding:0;
+        box-sizing:border-box;
+        font-family: Arial, sans-serif;
+    }
+
+    body{
+        background:#f4f4f4;
+        color:#333;
+        line-height:1.6;
+    }
+
+    header{
+        background:#ffb300;
+        color:white;
+        text-align:center;
+        padding:30px;
+    }
+
+    .container{
+        width:90%;
+        max-width:1000px;
+        margin:20px auto;
+        background:white;
+        padding:20px;
+        border-radius:10px;
+        box-shadow:0 0 10px rgba(0,0,0,0.2);
+    }
+
+    img{
+        width:100%;
+        max-width:700px;
+        display:block;
+        margin:20px auto;
+        border-radius:10px;
+    }
+
+    h2{
+        color:#ff8f00;
+        margin-top:20px;
+    }
+
+    ul{
+        margin-left:20px;
+    }
+
+    button{
+        background:#ff9800;
+        color:white;
+        border:none;
+        padding:12px 20px;
+        border-radius:5px;
+        cursor:pointer;
+        margin-top:20px;
+    }
+
+    button:hover{
+        background:#e68900;
+    }
+
+    #mensaje{
+        margin-top:15px;
+        font-weight:bold;
+        color:green;
+    }
+
+    footer{
+        text-align:center;
+        padding:20px;
+        background:#333;
+        color:white;
+        margin-top:30px;
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Conexión de un Interruptor de Escalera</h1>
+    <p>Instalación eléctrica básica para controlar una lámpara desde dos puntos.</p>
+</header>
+
+<div class="container">
+
+    <h2>¿Qué es un interruptor de escalera?</h2>
+    <p>
+        Un interruptor de escalera, también conocido como interruptor conmutado,
+        permite encender y apagar una lámpara desde dos lugares diferentes,
+        como en escaleras, pasillos o habitaciones con dos accesos.
+    </p>
+
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/3-way_switch_wiring_diagram.svg/800px-3-way_switch_wiring_diagram.svg.png" alt="Diagrama de interruptor de escalera">
+
+    <h2>Materiales necesarios</h2>
+    <ul>
+        <li>2 interruptores de escalera (conmutadores).</li>
+        <li>Cable eléctrico.</li>
+        <li>Lámpara o foco.</li>
+        <li>Caja de conexiones.</li>
+        <li>Destornillador y herramientas básicas.</li>
+    </ul>
+
+    <h2>Pasos de conexión</h2>
+    <ol>
+        <li>Conectar la fase al terminal común del primer interruptor.</li>
+        <li>Unir los terminales viajeros entre ambos interruptores.</li>
+        <li>Conectar el terminal común del segundo interruptor hacia la lámpara.</li>
+        <li>Conectar el neutro directamente a la lámpara.</li>
+        <li>Verificar todas las conexiones antes de energizar el circuito.</li>
+    </ol>
+
+    <button onclick="mostrarConsejo()">Mostrar consejo de seguridad</button>
+
+    <p id="mensaje"></p>
+
+</div>
+
+<footer>
+    <p>Electricidad Básica - Interruptor de Escalera</p>
+</footer>
+
+<script>
+function mostrarConsejo() {
+    document.getElementById("mensaje").innerHTML =
+    "⚠️ Antes de realizar cualquier conexión eléctrica, desconecta la energía desde el interruptor principal y utiliza equipo de protección adecuado.";
+}
+</script>
+
+</body>
+</html>
